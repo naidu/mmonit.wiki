@@ -1,0 +1,7 @@
+M/Monit does special url re-write.  So if you have a setup where you proxy forward a url to m/monit docker host then use the below configuration. 
+
+  ServerName mmonit.example.com  
+  ProxyPass        /  http://docker_running_host_IP:8080/
+  ProxyPassReverse /  http://docker_running_host_IP:8080/
+
+This should server your purpose. 
